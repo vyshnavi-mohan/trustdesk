@@ -178,6 +178,37 @@ trustdesk/
 ├── scripts/
 └── README.md
 ```
+## Application Screenshots
+
+### 1. Ticket Inbox
+View support tickets alongside customer and order information.
+
+![Ticket Inbox](docs/screenshots/01-ticket-inbox.png)
+
+### 2. AI-assisted Ticket Triage
+View ticket classification, priority, reasoning, and recommended support actions.
+
+![AI Triage](docs/screenshots/02-ai-triage.png)
+
+### 3. AI-generated Draft Reply
+Review generated customer responses and supporting knowledge-base citations.
+
+![Draft Reply](docs/screenshots/03-draft-reply.png)
+
+### 4. Human Approval Workflow
+Review pending support actions before approval and execution.
+
+![Action Approval](docs/screenshots/04-action-approval.png)
+
+### 5. Evaluation Results
+View evaluation metrics and individual test-case results.
+
+![Evaluations](docs/screenshots/06-audit-observability.png)
+
+### 6. Audit and Observability
+Inspect AI execution traces, guardrail outcomes, retrieved documents, and support action history.
+
+![Audit and Observability](docs/screenshots/05-evaluations.png)
 
 ## Repository
 
